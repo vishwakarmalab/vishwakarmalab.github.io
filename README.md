@@ -1,4 +1,4 @@
-# TEAM – Tissue Engineering and Mechanics Lab
+# TEAM Lab – Tissue Engineering and Mechanics Lab
 
 #### This is a repo for the lab website.
 
