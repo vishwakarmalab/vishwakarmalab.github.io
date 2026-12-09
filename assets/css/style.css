@@ -23,6 +23,10 @@
   --gold-400: #dcb848;   /* lighter gold: hovers, links on navy */
   --gold-300: #ecd48a;   /* pale gold: text over dark photos */
   --gold-700: #9a7712;   /* dark gold: accent text on white */
+  /* fonts: formal serif headings + friendly sans text */
+  --font-heading: "Lora", Georgia, "Times New Roman", serif;
+  --font-body: "Nunito Sans", "Segoe UI", Arial, sans-serif;
+
   /* text and lines */
   --ink:      #14213d;   /* headings */
   --text:     #333b4f;   /* body */
@@ -36,7 +40,7 @@
 # General
 --------------------------------------------------------------*/
 body {
-  font-family: "Open Sans", sans-serif;
+  font-family: var(--font-body);
   color: var(--text);
 }
 
@@ -56,7 +60,7 @@ h3,
 h4,
 h5,
 h6 {
-  font-family: "Raleway", sans-serif;
+  font-family: var(--font-heading);
 }
 
 /*--------------------------------------------------------------
@@ -132,7 +136,7 @@ h6 {
   padding: 0;
   line-height: 1;
   font-weight: 700;
-  font-family: "Poppins", sans-serif;
+  font-family: var(--font-heading);
 }
 
 #header .logo h1 a,
@@ -201,7 +205,7 @@ h6 {
   font-size: 13px;
   font-weight: 500;
   text-transform: uppercase;
-  font-family: "Poppins", sans-serif;
+  font-family: var(--font-body);
   white-space: nowrap;
   transition: 0.3s;
 }
@@ -432,9 +436,9 @@ h6 {
 
 #hero h1 {
   margin: 0 0 10px 0;
-  font-size: 48px;
+  font-size: 56px;
   font-weight: 700;
-  line-height: 56px;
+  line-height: 64px;
   color: #fff;
 }
 
@@ -443,13 +447,13 @@ h6 {
   margin-bottom: 40px;
   font-size: 15px;
   font-weight: 500;
-  font-family: "Open Sans", sans-serif;
+  font-family: var(--font-body);
   letter-spacing: 0.5px;
   text-transform: uppercase;
 }
 
 #hero .btn-get-started {
-  font-family: "Poppins", sans-serif;
+  font-family: var(--font-body);
   text-transform: uppercase;
   font-weight: 500;
   font-size: 14px;
@@ -484,8 +488,8 @@ h6 {
   }
 
   #hero h1 {
-    font-size: 32px;
-    line-height: 36px;
+    font-size: 38px;
+    line-height: 44px;
   }
 }
 
@@ -608,7 +612,7 @@ section {
 .counts .counters p {
   padding: 0;
   margin: 0 0 20px 0;
-  font-family: "Raleway", sans-serif;
+  font-family: var(--font-body);
   font-size: 15px;
   font-weight: 500;
 }
@@ -702,7 +706,7 @@ section {
 }
 
 .cta .cta-btn {
-  font-family: "Raleway", sans-serif;
+  font-family: var(--font-body);
   text-transform: uppercase;
   font-weight: 600;
   font-size: 15px;
@@ -759,7 +763,7 @@ cta2 {
 }
 
 .cta2 .cta-btn {
-  font-family: "Raleway", sans-serif;
+  font-family: var(--font-body);
   text-transform: uppercase;
   font-weight: 600;
   font-size: 15px;
@@ -809,7 +813,7 @@ cta2 {
 }
 
 .cta1 .cta-btn {
-  font-family: "Raleway", sans-serif;
+  font-family: var(--font-body);
   text-transform: uppercase;
   font-weight: 600;
   font-size: 15px;
@@ -958,7 +962,7 @@ cta2 {
   margin-bottom: 5px;
   transition: all 0.3s ease-in-out;
   border-radius: 50px;
-  font-family: "Poppins", sans-serif;
+  font-family: var(--font-body);
 }
 
 .portfolio #portfolio-flters li:hover,
@@ -1518,7 +1522,7 @@ cta2 {
   font-size: 14px;
   line-height: 24px;
   margin-bottom: 0;
-  font-family: "Raleway", sans-serif;
+  font-family: var(--font-body);
   color: var(--text-2);
 }
 

@@ -9,9 +9,13 @@ After editing either one, run from the site root:
     python3 _tools/sync_layout.py            # rewrite the pages
     python3 _tools/sync_layout.py --check    # only report pages that are out of date
 
+It also stamps the stylesheet link with a fingerprint of style.css (style.css?v=abc123), so browsers
+and CDNs always fetch the newest CSS after you change it.
+
 The pages stay plain, complete HTML files, so GitHub Pages serves them as before
 (no build step is needed there). Folders starting with "_" are not published.
 """
+import hashlib
 import re
 import sys
 from pathlib import Path
@@ -41,6 +45,13 @@ HEADER_RE = re.compile(r'[ \t]*<!-- ======= Header[^\n]*-->\n[ \t]*<header id="h
 FOOTER_RE = re.compile(r'[ \t]*<!-- ======= Footer[^\n]*-->\n[ \t]*<footer id="footer">.*?</footer><!-- End Footer -->', re.S)
 
 
+CSS_LINK_RE = re.compile(r'(assets/css/style\.css)(\?v=[0-9a-f]+)?(")')
+
+
+def css_fingerprint():
+    return hashlib.md5((ROOT / "assets" / "css" / "style.css").read_bytes()).hexdigest()[:8]
+
+
 def read_include(name):
     return (ROOT / "_includes" / name).read_text(encoding="utf-8").replace("\r\n", "\n").rstrip("\n")
 
@@ -55,6 +66,7 @@ def render_header(template, page):
 
 def sync(check_only):
     header_t, footer = read_include("header.html"), read_include("footer.html")
+    fp = css_fingerprint()
     stale = []
     for page in PAGES:
         path = ROOT / page
@@ -64,6 +76,7 @@ def sync(check_only):
         header = render_header(header_t, page)
         new, n_h = HEADER_RE.subn(lambda m: header, text, count=1)
         new, n_f = FOOTER_RE.subn(lambda m: footer, new, count=1)
+        new = CSS_LINK_RE.sub(lambda m: m.group(1) + "?v=" + fp + m.group(3), new, count=1)
         if n_h != 1 or n_f != 1:
             print("!! %s: header/footer block not found (header=%d, footer=%d)" % (page, n_h, n_f))
             stale.append(page)
