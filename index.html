@@ -5,7 +5,7 @@
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
 
-  <title>EMLAB</title>
+  <title>TEAM – Tissue Engineering and Mechanics Lab, IISc</title>
   <meta content="" name="description">
   <meta content="" name="keywords">
 
@@ -38,45 +38,28 @@
 
 <body>
 
-  <!-- ======= Header ======= -->
+  <!-- ======= Header (shared: edit _includes/header.html, then run _tools/sync_layout.py) ======= -->
   <header id="header" class="fixed-top d-flex align-items-center">
     <div class="container">
       <div class="header-container d-flex align-items-center justify-content-between">
         <div class="logo">
-          <h1 class="text-light"><a href="index.html"><span>EMLAB</span></a></h1>
-          <!-- Uncomment below if you prefer to use an image logo -->
-          <!-- <a href="index.html"><img src="assets/img/logo.png" alt="" class="img-fluid"></a>-->
+          <h1 class="text-light"><a href="index.html"><span>TEAM</span></a></h1>
         </div>
 
         <nav id="navbar" class="navbar">
           <ul>
-            <li><a class="nav-link scrollto active" href="#hero">Home</a></li>
-            <li><a class="nav-link scrollto" href="#about">About Us</a></li>
-            <li><a class="nav-link scrollto" href="#services">Research</a></li>
-            <li><a class="nav-link scrollto" href="team.html">Team</a></li>
-            <li><a class="nav-link scrollto " href="memories.html">Memories</a></li>
-            <li><a class="nav-link scrollto " href="Publications.html">Publications</a></li>
+            <li><a class="nav-link scrollto active" href="index.html#hero">Home</a></li>
+            <li><a class="nav-link scrollto" href="index.html#about">About Us</a></li>
+            <li><a class="nav-link scrollto" href="research.html">Research</a></li>
+            <li><a class="nav-link scrollto" href="team.html">Members</a></li>
+            <li><a class="nav-link scrollto" href="memories.html">Join US</a></li>
+            <li><a class="nav-link scrollto" href="Publications.html">Publications</a></li>
 
-            <!--<li class="dropdown"><a href="#"><span>Publications</span> <i class="bi bi-chevron-down"></i></a>
-              <ul>
-                <li><a href="#">Drop Down 1</a></li>
-                <li class="dropdown"><a href="#"><span>Deep Drop Down</span> <i class="bi bi-chevron-right"></i></a>
-                  <ul>
-                    <li><a href="#">Deep Drop Down 1</a></li>
-                    <li><a href="#">Deep Drop Down 2</a></li>
-                    <li><a href="#">Deep Drop Down 3</a></li>
-                    <li><a href="#">Deep Drop Down 4</a></li>
-                    <li><a href="#">Deep Drop Down 5</a></li>
-                  </ul>
-                </li>
-                <li><a href="#">Drop Down 2</a></li>
-                <li><a href="#">Drop Down 3</a></li>
-                <li><a href="#">Drop Down 4</a></li>
-              </ul>
-            </li>-->
-            <li><a class="nav-link scrollto" href="#contact">Contact</a></li>
+            <li><a class="nav-link scrollto" href="index.html#contact">Contact</a></li>
+            <!--
             <li><a class="getstarted scrollto" href="https://be.iisc.ac.in/" target = "_blank">BE</a></li>
             <li><a class="getstarted scrollto" href="https://iisc.ac.in/" target = "_blank">IISc</a></li>
+            -->
           </ul>
           <i class="bi bi-list mobile-nav-toggle"></i>
         </nav><!-- .navbar -->
@@ -90,12 +73,12 @@
     <div class="container text-center position-relative" data-aos="fade-in" data-aos-delay="200">
 
 
-      <h1>Epithelial Mechanobiology Lab</h1>
-      <h2></h2>
-      <h1>Indian Institute of Science</h1>
+      <h1><span class="hero-word" style="--i:0">Tissue</span> <span class="hero-word" style="--i:1">Engineering</span> <span class="hero-word" style="--i:2">and</span> <span class="hero-word" style="--i:3">Mechanics</span> <span class="hero-word" style="--i:4">Lab</span></h1>
+
       <h2></h2>
       <!-- <a href="#about" class="btn-get-started scrollto">Get Started</a> -->
     </div>
+    <a href="#about" class="hero-scroll scrollto" aria-label="Scroll down"><i class="bi bi-chevron-double-down"></i></a>
   </section><!-- End Hero -->
 
   <main id="main">
@@ -141,7 +124,7 @@
 
         <div class="row content">
           <div class="col-lg-6" data-aos="fade-right" data-aos-delay="100">
-            <h2>Epithelial Mechanobiology Lab (EMLAB) </h2>
+            <h2>Tissue Engineering and Mechanics Lab</h2>
             <h4>Department of BioEngineering</h4>
             <h3>Indian Institute of Science</h3>
           </div>
@@ -264,6 +247,8 @@
 
 
 
+    <!-- ======= Research (moved to research.html; kept here commented out) ======= -->
+    <!--
     <section id="services" class="services section-bg">
       <div class="container">
         <div class="row">
@@ -277,7 +262,6 @@
     </section>
 
 
-    <!-- Cta1 Section -->
       <section id="cta1" class="cta1">
         <div class="container" >
 
@@ -285,13 +269,23 @@
             <h3>Chaos within the tissue</h3>
             <br>
             <div style="text-align:right;">
-                <img src="assets/img/projects/Project-1.jpg" class="img-fluid" alt="">
                 <p><br>Cells within the tissue are genotypically similar but show a chaotic biochemical and physical landscape at any given instant. Why do our cells need this heterogeneity? Is heterogeneity just noise or does this have a physiological relevance? We study the crosstalk between biochemical and physical heterogeneity within epithelial monolayers to understand its role in tissue remodelling and cancer initiation.</p>
+                <div class="cta-row">
+                <div class="cta-people">
+                  <span class="cta-people-label">Contributors:</span>
+                  <a href="404.html" title="Sindhu"><img src="assets/img/team/Sindhu.jpg" alt="Sindhu"></a>
+                  <a href="404.html" title="Harshini"><img src="assets/img/team/Harshini.jpeg" alt="Harshini"></a>
+                  <a href="404.html" title="Rashmi"><img src="assets/img/team/rashmi.jpg" alt="Rashmi"></a>
+                  <a href="404.html" title="Jijo"><img src="assets/img/team/Jijo.jpeg" alt="Jijo"></a>
+                </div>
+                <div class="cta-paper">
+                  <a href="Publications.html" class="cta-paper-link">Read the research paper <i class="bi bi-arrow-right"></i></a>
+                </div>
+                </div>
             </div>
           </div>
         </div>
       </section>
-    <!-- End Cta1 Section -->
 
     <section id="services" class="services section-bg">
     </section>
@@ -302,9 +296,20 @@
           <div class="text-center" data-aos="zoom-in">
             <h3>Contextual oncogenesis</h3>
             <br>
-            <img src="assets/img/projects/breastacini2.png" class="img-fluid" alt="">
                   <p><br>Breast cancer majorly originates in the milk-producing lobules of the mammary breast. These lobules are of epithelial origin, spherical in shape and surrounded by a basement membrane. We ask, How does cancer originate in these lobules? Why does the incidence of breast cancer increase as we age?</p>
                   <p>To address these questions, we make organoids of breast acini in the lab mimicking aged Vs normal breast tissue. We then sporadically transform healthy tissue cells into oncogenic mutants to study the cellular mechanisms underlying cancer initiation.</p>
+                <div class="cta-row">
+                <div class="cta-people">
+                  <span class="cta-people-label">Contributors:</span>
+                  <a href="404.html" title="Sindhu"><img src="assets/img/team/Sindhu.jpg" alt="Sindhu"></a>
+                  <a href="404.html" title="Harshini"><img src="assets/img/team/Harshini.jpeg" alt="Harshini"></a>
+                  <a href="404.html" title="Rashmi"><img src="assets/img/team/rashmi.jpg" alt="Rashmi"></a>
+                  <a href="404.html" title="Jijo"><img src="assets/img/team/Jijo.jpeg" alt="Jijo"></a>
+                </div>
+                <div class="cta-paper">
+                  <a href="Publications.html" class="cta-paper-link">Read the research paper <i class="bi bi-arrow-right"></i></a>
+                </div>
+                </div>
           </div>
         </div>
       </section>
@@ -319,10 +324,21 @@
             <h3>The Cancer's Cradle</h3>
             <br>
             <div style="text-align:left;">
-              <img src="assets/img/projects/lung.png" class="img-fluid" alt="">
                     <p><br><br>"The Cancer's Cradle" evokes the earliest, most formative stages of cancer development, a period often hidden and subtle yet critical for the disease's emergence.  It represents the microenvironment where the initial cellular changes occur, the complex interplay of genetic mutations, environmental factors, and cellular signaling that conspire to give rise to malignancy.  Like a cradle nurturing a newborn, this environment fosters the nascent cancer cells, providing the necessary conditions for them to grow and evolve. Understanding the specific characteristics of "The Cancer's Cradle"—the unique combination of growth factors, immune responses, and structural support—is crucial for developing effective strategies to prevent cancer initiation
                       <br><br>We are developing advanced 3D organotypic models of the lung to investigate the intricate interplay between precancerous fibrotic conditions and the initiation of lung cancer.  By recreating the complex microenvironment of the lung within these models, we aim to unravel the mechanisms by which fibrosis contributes to cancer development.
                       These 3D models offer a more physiologically relevant platform than traditional 2D cultures, allowing for the study of cell-matrix interactions, growth factor signaling, and the impact of mechanical forces on cancer initiation</p>
+                <div class="cta-row">
+                <div class="cta-people">
+                  <span class="cta-people-label">Contributors:</span>
+                  <a href="404.html" title="Sindhu"><img src="assets/img/team/Sindhu.jpg" alt="Sindhu"></a>
+                  <a href="404.html" title="Harshini"><img src="assets/img/team/Harshini.jpeg" alt="Harshini"></a>
+                  <a href="404.html" title="Rashmi"><img src="assets/img/team/rashmi.jpg" alt="Rashmi"></a>
+                  <a href="404.html" title="Jijo"><img src="assets/img/team/Jijo.jpeg" alt="Jijo"></a>
+                </div>
+                <div class="cta-paper">
+                  <a href="Publications.html" class="cta-paper-link">Read the research paper <i class="bi bi-arrow-right"></i></a>
+                </div>
+                </div>
             </div>
           </div>
         </div>
@@ -338,13 +354,25 @@
             <h3>From iPSCs to GBM: Building a Vascularized Cerebral Organoid Model</h3>
             <br>
             <div style="text-align:right;">
-              <img src="assets/img/projects/brain.png" class="img-fluid" alt="">
               <p><br><br>Glioblastoma (GBM), a grade IV brain tumor, often presents without a traceable pre-cancerous stage, leaving its origins shrouded in mystery.  To truly understand how this aggressive cancer begins, our research is focused on developing a vascularized cerebral organoid from induced pluripotent stem cells (iPSCs), a crucial step towards recreating the complex brain microenvironment in the lab. This innovative approach promises to unlock the secrets of GBM initiation, paving the way for earlier diagnosis and more effective treatments.</p>
+                <div class="cta-row">
+                <div class="cta-people">
+                  <span class="cta-people-label">Contributors:</span>
+                  <a href="404.html" title="Sindhu"><img src="assets/img/team/Sindhu.jpg" alt="Sindhu"></a>
+                  <a href="404.html" title="Harshini"><img src="assets/img/team/Harshini.jpeg" alt="Harshini"></a>
+                  <a href="404.html" title="Rashmi"><img src="assets/img/team/rashmi.jpg" alt="Rashmi"></a>
+                  <a href="404.html" title="Jijo"><img src="assets/img/team/Jijo.jpeg" alt="Jijo"></a>
+                </div>
+                <div class="cta-paper">
+                  <a href="Publications.html" class="cta-paper-link">Read the research paper <i class="bi bi-arrow-right"></i></a>
+                </div>
+                </div>
 
             </div>
           </div>
         </div>
       </section>
+    -->
 
 
 
@@ -424,11 +452,11 @@
 
 
     <!-- Collaboraors Section -->
-    <section id="team" class="team">
+    <section id="team" class="team collab-side">
 
       <div class="container">
         <div class="row">
-          <div class="col-lg-11">
+          <div class="col-lg-6">
             <div class="section-title" data-aos="fade-right">
               <h2>Our Collaborators</h2>
               <p></p>
@@ -450,9 +478,9 @@
 
           </div>
 
-        <div class="col-lg-11">
+        <div class="col-lg-6">
             <div class="section-title" data-aos="fade-right">
-              <h2><br><br><br>Funding</h2>
+              <h2>Funding</h2>
               <p></p>
             </div>
             <div class="row">
@@ -477,19 +505,21 @@
 
 
     <!-- ======= Cta Section (Join Us) ======= -->
+<!--
     <section id="cta" class="cta">
       <div class="container">
 
         <div class="text-center" data-aos="zoom-in">
           <h3>Join Us</h3>
-          <p>We are actively seeking highly motivated and talented individuals to join our lab as PhD students or postdoctoral fellows. Our research program provides exciting opportunities to contribute to cutting-edge projects at the forefront of Mechanobiology, and to collaborate with a dynamic team of scientists. With state-of-the-art facilities and a collaborative research environment, we offer excellent opportunities for professional development and scientific discovery. Join us in our mission to make a positive impact on society through science!</p>
+          <p>We are actively seeking highly motivated and talented individuals to join our lab!</p>
           <a class="cta-btn" href="https://admissions.iisc.ac.in/">PhD Positions</a>
           <a class="cta-btn" href="https://iisc.ac.in/post-docs/">Postdocs</a>
           <br>
           <a class="cta-btn" >Research Interns - <i style="color: white; text-transform: capitalize;">Feel free to write to us for potential opportunities.</i> </a>
         </div>
       </div>
-    </section><!-- End Cta Section -->
+    </section>
+    --><!-- End Cta Section -->
 
 
 
@@ -510,7 +540,6 @@
           <div class="col-lg-4" data-aos="fade-right">
             <div class="section-title">
               <h2>Contact Us</h2>
-                <a class="twitter-timeline" data-height="500" data-theme="light" href="https://twitter.com/Medhavishwa">Tweets by Medhavishwa</a> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
             </div>
           </div>
 
@@ -571,7 +600,7 @@
 
   </main><!-- End #main -->
 
-  <!-- ======= Footer ======= -->
+  <!-- ======= Footer (shared: edit _includes/footer.html, then run _tools/sync_layout.py) ======= -->
   <footer id="footer">
 
     <div class="footer-top">
@@ -579,7 +608,7 @@
         <div class="row">
 
           <div class="col-lg-3 col-md-6 footer-contact">
-            <h3>Epithelial Mechanobiology Lab</h3>
+            <h3>Tissue Engineering and Mechanics Lab</h3>
             <p>
               Department of BioEngineering<br>
               Indian Institute of Science<br>
@@ -592,12 +621,12 @@
           <div class="col-lg-2 col-md-6 footer-links">      <!--col-lg-2 changed to col-lg-3 to shift the column-->
             <h4>Useful Links</h4>
             <ul>
-              <li><i class="bx bx-chevron-right"></i> <a href="#">Home</a></li>
-              <li><i class="bx bx-chevron-right"></i> <a href="#about">About us</a></li>
-              <li><i class="bx bx-chevron-right"></i> <a href="#services">Research</a></li>
-              <li><i class="bx bx-chevron-right"></i> <a href="#team">Team</a></li>
-              <li><i class="bx bx-chevron-right"></i> <a href="https://be.iisc.ac.in/" target = "_blank">BE</a></li>
-              <li><i class="bx bx-chevron-right"></i> <a href="https://iisc.ac.in/" target = "_blank">IISc</a></li>
+              <li><i class="bx bx-chevron-right"></i> <a href="index.html">Home</a></li>
+              <li><i class="bx bx-chevron-right"></i> <a href="index.html#about">About us</a></li>
+              <li><i class="bx bx-chevron-right"></i> <a href="research.html">Research</a></li>
+              <li><i class="bx bx-chevron-right"></i> <a href="team.html">Team</a></li>
+              <li><i class="bx bx-chevron-right"></i> <a href="https://be.iisc.ac.in/" target = "_blank">Department of Bioengineering</a></li>
+              <li><i class="bx bx-chevron-right"></i> <a href="https://iisc.ac.in/" target = "_blank">Indian Institute of Science</a></li>
               <!-- <li><i class="bx bx-chevron-right"></i> <a href="#">Privacy policy</a></li>-->
             </ul>
           </div>
@@ -649,7 +678,7 @@
           <!-- You can delete the links only if you purchased the pro version. -->
           <!-- Licensing information: https://bootstrapmade.com/license/ -->
           <!-- Purchase the pro version with working PHP/AJAX contact form: https://bootstrapmade.com/bethany-free-onepage-bootstrap-theme/ -->
-          <p>Update: Feb 2025</p>
+          <p>Update: Dec 2026</p>
           <I>Web Development by Chandan Shringi
             <!-- <p style="font-size:0.9em;"> Design adapted from  <a style="font-size:0.9em;" href="https://bootstrapmade.com/">BootstrapMade</a></I></p> -->
 

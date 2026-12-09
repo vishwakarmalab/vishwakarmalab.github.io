@@ -383,7 +383,7 @@ h6 {
 --------------------------------------------------------------*/
 #hero {
   width: 100%;
-  height: 80vh;
+  height: 100vh;
   background: url("../img/hero-bg.jpg") center center;
   background-size: cover;
   position: relative;
@@ -700,7 +700,7 @@ section {
 .cta2 {
   width: 100%;
   height: auto;
-  background: linear-gradient(rgba(2, 2, 2, 0), rgba(0, 0, 0, 0.5)), url("../img/projects/cta1.jpg") fixed center center;
+  background: linear-gradient(rgba(2, 2, 2, 0), rgba(0, 0, 0, 0.5)), url("../img/projects/project-bg-2.png") fixed center center;
   background-size: cover;
   padding: 60px 0;
 }
@@ -757,7 +757,7 @@ cta2 {
 .cta1 {
   width: 100%;
   height: auto;
-  background: linear-gradient(rgba(2, 2, 2, 0), rgba(0, 0, 0, 0.5)), url("../img/projects/cta1.jpg") fixed center center;
+  background: linear-gradient(rgba(2, 2, 2, 0), rgba(0, 0, 0, 0.5)), url("../img/projects/project-bg-1.png") fixed center center;
   background-size: cover;
   padding: 60px 0;
 }
@@ -805,7 +805,7 @@ cta2 {
 .cta3 {
   width: 100%;
   height: auto;
-  background: linear-gradient(rgba(2, 2, 2, 0), rgba(0, 0, 0, 0.5)), url("../img/projects/cta1.jpg") fixed center center;
+  background: linear-gradient(rgba(2, 2, 2, 0), rgba(0, 0, 0, 0.5)), url("../img/projects/project-bg-3.png") fixed center center;
   background-size: cover;
   padding: 60px 0;
 }
@@ -827,7 +827,7 @@ cta2 {
 .cta4 {
   width: 100%;
   height: auto;
-  background: linear-gradient(rgba(2, 2, 2, 0), rgba(0, 0, 0, 0.5)), url("../img/projects/cta1.jpg") fixed center center;
+  background: linear-gradient(rgba(2, 2, 2, 0), rgba(0, 0, 0, 0.5)), url("../img/projects/project-bg-4.png") fixed center center;
   background-size: cover;
   padding: 60px 0;
 }
@@ -1659,3 +1659,968 @@ cta2 {
                 max-width: 300px;
             }
         }
+/*--------------------------------------------------------------
+# Top bar blends with background (desktop, until scrolled)
+--------------------------------------------------------------*/
+@media (min-width: 993px) {
+  #header:not(.header-scrolled) .header-container,
+  #header:not(.header-scrolled) .logo {
+    background: transparent;
+  }
+
+  /* inner pages: light background, indigo logo */
+  #header:not(.header-scrolled) .logo h1 a,
+  #header:not(.header-scrolled) .logo h1 a:hover {
+    color: #6667ab;
+  }
+
+  /* home page: sits over the hero photo, so use white text */
+  body:has(#hero) #header:not(.header-scrolled) .logo h1 a,
+  body:has(#hero) #header:not(.header-scrolled) .navbar > ul > li > a:not(.getstarted) {
+    color: #fff;
+  }
+
+  body:has(#hero) #header:not(.header-scrolled) .navbar > ul > li > a:not(.getstarted):hover,
+  body:has(#hero) #header:not(.header-scrolled) .navbar > ul > li > a.active {
+    color: #c9caea;
+  }
+}
+
+/*--------------------------------------------------------------
+# Cta1 people (small circular photos linking to pages)
+--------------------------------------------------------------*/
+.cta1 .cta-row,
+.cta2 .cta-row,
+.cta3 .cta-row,
+.cta4 .cta-row {
+  display: flex;
+  flex-direction: row-reverse;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px 40px;
+  margin-top: 20px;
+}
+
+.cta1 .cta-people,
+.cta2 .cta-people,
+.cta3 .cta-people,
+.cta4 .cta-people {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.cta1 .cta-people-label,
+.cta2 .cta-people-label,
+.cta3 .cta-people-label,
+.cta4 .cta-people-label {
+  color: #fff;
+  font-weight: 600;
+  margin-right: 6px;
+}
+
+.cta1 .cta-people a,
+.cta2 .cta-people a,
+.cta3 .cta-people a,
+.cta4 .cta-people a {
+  display: block;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 2px solid #fff;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cta1 .cta-people a:hover,
+.cta2 .cta-people a:hover,
+.cta3 .cta-people a:hover,
+.cta4 .cta-people a:hover {
+  transform: scale(1.12);
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.6);
+}
+
+.cta1 .cta-people img,
+.cta2 .cta-people img,
+.cta3 .cta-people img,
+.cta4 .cta-people img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Cta1 "to know more" link to the research paper */
+.cta1 .cta-paper,
+.cta2 .cta-paper,
+.cta3 .cta-paper,
+.cta4 .cta-paper {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.cta1 .cta-paper-label,
+.cta2 .cta-paper-label,
+.cta3 .cta-paper-label,
+.cta4 .cta-paper-label {
+  color: #fff;
+  font-weight: 600;
+  margin-right: 6px;
+}
+
+.cta1 .cta-paper-link,
+.cta2 .cta-paper-link,
+.cta3 .cta-paper-link,
+.cta4 .cta-paper-link {
+  display: inline-block;
+  padding: 6px 20px;
+  border: 2px solid #fff;
+  border-radius: 25px;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.cta1 .cta-paper-link:hover,
+.cta2 .cta-paper-link:hover,
+.cta3 .cta-paper-link:hover,
+.cta4 .cta-paper-link:hover {
+  background: #6667ab;
+  border-color: #6667ab;
+  color: #fff;
+}
+
+/* Compact team grid (team.html): 4 members per row on desktop */
+.team.team-compact .member {
+  padding: 6px;
+}
+
+/* tighter gaps between cards */
+.team.team-compact .container .container > .row {
+  --bs-gutter-x: 2.25rem;
+}
+
+.team.team-compact .row > [class*="col-"].mt-4 {
+  margin-top: 5.25rem !important;
+}
+
+@media (max-width: 991px) {
+  .team.team-compact .member .pic {
+    max-width: 88%;
+  }
+
+  .team.team-compact .member h4 {
+    font-size: 14px;
+  }
+
+  .team.team-compact .member span {
+    font-size: 12px;
+  }
+}
+
+.team.team-compact .member .pic {
+  width: 88%;
+  max-width: 88%;
+  margin-bottom: 8px;
+  border-radius: 10px;
+}
+
+.team.team-compact .member h4 {
+  font-size: 17px;
+}
+
+.team.team-compact .member span {
+  font-size: 14px;
+}
+
+/* Larger social buttons on the team page */
+.team.team-compact .member .social a {
+  width: 40px;
+  height: 40px;
+}
+
+.team.team-compact .member .social a i {
+  font-size: 20px;
+}
+
+/* Team photo: hover to fade the image and reveal a text block */
+.team.team-compact .member .pic {
+  position: relative;
+  background: #6667ab;
+}
+
+.team.team-compact .member .pic img {
+  display: block;
+  width: 100%;
+  transition: opacity 0.35s ease;
+}
+
+.team.team-compact .member .pic .pic-text {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  opacity: 0;
+  transition: opacity 0.35s ease;
+  pointer-events: none;
+}
+
+.team.team-compact .member .pic .pic-text p {
+  margin: 0;
+  color: #fff;
+  font-size: 13px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.team.team-compact .member .pic:hover img {
+  opacity: 0.25;
+}
+
+.team.team-compact .member .pic:hover .pic-text {
+  opacity: 1;
+}
+
+@media (max-width: 991px) {
+  .team.team-compact .member .pic .pic-text p {
+    font-size: 11px;
+  }
+}
+
+/*--------------------------------------------------------------
+# Memories slideshow
+--------------------------------------------------------------*/
+.slideshow {
+  --slide-h: 62vh;
+  position: relative;
+  /* fixed 4:3 frame so arrows stay in the same spot on every slide */
+  width: min(100%, 900px, calc((var(--slide-h) - 40px) * 1.3333));
+  margin: 0 0 0 auto;
+}
+
+.slideshow .slides {
+  position: relative;
+  aspect-ratio: 4 / 3;
+}
+
+.slideshow .slide {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  opacity: 0;
+  visibility: hidden;
+  /* the outgoing slide stays fully visible until the new one has faded in over it */
+  transition: opacity 0s linear 1.2s, visibility 0s linear 1.2s;
+}
+
+.slideshow .slide.active {
+  opacity: 1;
+  visibility: visible;
+  z-index: 1;
+  transition: opacity 1.2s ease-in-out, visibility 0s linear 0s;
+}
+
+/* gentle settle: the incoming photo eases from slightly zoomed to normal */
+.slideshow .slide .slide-frame {
+  transform: scale(1.03);
+  transition: transform 1.6s ease-out;
+}
+
+.slideshow .slide.active .slide-frame {
+  transform: scale(1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .slideshow .slide,
+  .slideshow .slide.active,
+  .slideshow .slide .slide-frame {
+    transition-duration: 0.01s;
+  }
+}
+
+.slideshow .slide-frame {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  max-width: 100%;
+  height: 100%;
+  line-height: 0;
+}
+
+.slideshow .slide img {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: 10px;
+}
+
+.slideshow .slide figcaption {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  margin-top: 10px;
+  min-height: 30px;
+  color: #444444;
+  text-align: center;
+}
+
+.slideshow .slide-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: #fff;
+  font-size: 28px;
+  line-height: 1;
+  text-shadow: 0 0 3px rgba(0, 0, 0, 0.9), 0 0 8px rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.3s;
+  z-index: 2;
+}
+
+.slideshow .slide-arrow:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.slideshow .slide-arrow.prev {
+  left: 10px;
+}
+
+.slideshow .slide-arrow.next {
+  right: 10px;
+}
+
+.slideshow .slide-counter {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  margin-top: 48px;
+  text-align: center;
+  font-size: 14px;
+  color: #777;
+}
+
+@media (max-width: 575px) {
+  .slideshow .slide-arrow {
+    width: 36px;
+    height: 36px;
+    font-size: 22px;
+  }
+
+  .slideshow {
+    --slide-h: 55vh;
+  }
+}
+
+/* Memories page: "Join Us" on the left, same height as the slideshow on the right */
+.memories-row .cta {
+  height: 100%;
+  min-height: 300px;
+  display: flex;
+  align-items: center;
+  padding: 40px 0;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.memories-row .cta .container {
+  width: 100%;
+}
+
+.memories-row .cta h3 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.memories-row .cta p {
+  font-size: 17px;
+  line-height: 1.5;
+  margin-bottom: 24px;
+}
+
+.memories-row .cta .cta-btn {
+  margin-top: 14px;
+}
+
+/* more space between the PhD Positions and Postdocs buttons */
+.memories-row .cta .cta-btn[href] {
+  margin-left: 12px;
+  margin-right: 12px;
+}
+
+/* extra space above the Research Interns button (the one without a link) */
+.memories-row .cta .cta-btn:not([href]) {
+  margin-top: 40px;
+}
+
+/* empty background (no photo, no color): dark text and outlines so it reads on the white page */
+.memories-row .cta {
+  background: none;
+}
+
+.memories-row .cta h3 {
+  color: #36343a;
+}
+
+.memories-row .cta p {
+  color: #444444;
+}
+
+.memories-row .cta .cta-btn {
+  color: #36343a;
+  border-color: #6667ab;
+}
+
+.memories-row .cta .cta-btn i {
+  color: #6667ab !important;
+}
+
+.memories-row .cta .cta-btn:hover {
+  background: #6667ab;
+  border-color: #6667ab;
+  color: #fff;
+}
+
+.memories-row .cta .cta-btn:hover i {
+  color: #fff !important;
+}
+
+@media (max-width: 991px) {
+  .memories-row .cta {
+    height: auto;
+    padding: 60px 0;
+  }
+}
+
+.memories-row {
+  margin-bottom: 90px; /* room for the caption and counter hanging below the photo */
+}
+
+/*--------------------------------------------------------------
+# Footer polish
+--------------------------------------------------------------*/
+#footer {
+  background: #e4e4f3;
+}
+
+#footer .footer-top {
+  padding: 45px 0 25px 0;
+  border-top: 3px solid #6667ab;
+  background: #eeeef8;
+}
+
+/* contact column */
+#footer .footer-top .footer-contact h3 {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #36343a;
+  margin-bottom: 18px;
+}
+
+#footer .footer-top .footer-contact p {
+  line-height: 1.9;
+  color: #6b6872;
+}
+
+#footer .footer-top .footer-contact strong {
+  color: #36343a;
+}
+
+#footer .footer-top .footer-contact strong + a {
+  margin-left: 0.35em;
+}
+
+/* links column */
+#footer .footer-top .footer-links h4 {
+  color: #36343a;
+  margin-bottom: 12px;
+}
+
+@media (min-width: 992px) {
+  #footer .footer-top .footer-links {
+    flex: 0 0 auto;
+    width: 33.33333%;
+  }
+
+  #footer .footer-top .footer-links ul li,
+  #footer .footer-top .footer-links ul li:first-child {
+    break-inside: avoid;
+    padding: 6px 0;
+  }
+}
+
+/* bottom bar: both notes on one line, update date left, credit right */
+#footer .credits {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 6px 24px;
+  width: 100%;
+}
+
+#footer .credits p {
+  margin: 0;
+}
+
+#footer .container.d-md-flex .me-md-auto {
+  width: 100%;
+  margin-right: 0 !important;
+}
+
+/*--------------------------------------------------------------
+# Hero animation (home page)
+--------------------------------------------------------------*/
+/* words rise and fade in one after another */
+#hero h1 .hero-word {
+  display: inline-block;
+  opacity: 0;
+  transform: translateY(28px);
+  animation: heroWord 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) forwards;
+  animation-delay: calc(0.35s + var(--i, 0) * 0.14s);
+}
+
+@keyframes heroWord {
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* a thin line draws itself under the heading */
+#hero h1::after {
+  content: "";
+  display: block;
+  width: 0;
+  height: 3px;
+  margin: 22px auto 0;
+  border-radius: 2px;
+  background: #fff;
+  animation: heroLine 1s ease-out 1.2s forwards;
+}
+
+@keyframes heroLine {
+  to {
+    width: 200px;
+  }
+}
+
+/* the dark overlay slowly breathes */
+#hero:before {
+  animation: heroBreathe 9s ease-in-out infinite alternate;
+}
+
+@keyframes heroBreathe {
+  from {
+    opacity: 0.78;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* bouncing scroll-down cue */
+#hero .hero-scroll {
+  position: absolute;
+  left: 50%;
+  bottom: 28px;
+  z-index: 2;
+  width: 44px;
+  height: 44px;
+  margin-left: -22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 28px;
+  opacity: 0;
+  animation: heroCue 0.8s ease-out 2s forwards, heroBounce 1.8s ease-in-out 2.8s infinite;
+}
+
+#hero .hero-scroll:hover {
+  color: #c9caea;
+}
+
+@keyframes heroCue {
+  to {
+    opacity: 0.9;
+  }
+}
+
+@keyframes heroBounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(10px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #hero h1 .hero-word {
+    opacity: 1;
+    transform: none;
+    animation: none;
+  }
+
+  #hero h1::after {
+    width: 200px;
+    animation: none;
+  }
+
+  #hero:before,
+  #hero .hero-scroll {
+    animation: none;
+  }
+
+  #hero .hero-scroll {
+    opacity: 0.9;
+  }
+}
+
+/* Home page: Collaborators and Funding side by side */
+.collab-side .member {
+  padding: 0;
+}
+
+.collab-side .gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px 20px;
+  padding: 10px 0;
+  justify-items: center;
+  align-items: center;
+}
+
+.collab-side .gallery a {
+  width: 100%;
+  max-width: 170px;
+}
+
+@media (max-width: 991px) {
+  .collab-side .col-lg-6 + .col-lg-6 {
+    margin-top: 30px;
+  }
+}
+
+@media (max-width: 575px) {
+  .collab-side .gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/*--------------------------------------------------------------
+# Research page: text on one side, picture on the other (alternating)
+--------------------------------------------------------------*/
+.research-item {
+  padding: 70px 0;
+}
+
+.research-item h3 {
+  font-size: 30px;
+  font-weight: 700;
+  color: #36343a;
+  margin-bottom: 18px;
+}
+
+.research-item p {
+  color: #444444;
+  line-height: 1.75;
+  text-align: left;
+}
+
+/* the picture sits straight on the page: no frame, no shadow, full column width */
+.research-item .research-img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+/* all projects on plain white so the white-background figures blend in (no grey boxes) */
+.research-item,
+.research-item.section-bg {
+  background: #fff;
+}
+
+.research-item + .research-item {
+  border-top: 1px solid #eeeeee;
+}
+
+/* contributors + paper button */
+.research-item .cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px 24px;
+  margin-top: 26px;
+}
+
+.research-item .cta-people {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.research-item .cta-people-label {
+  color: #36343a;
+  font-weight: 600;
+  margin-right: 4px;
+}
+
+.research-item .cta-people a {
+  display: block;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 2px solid #fff;
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.research-item .cta-people a:hover {
+  transform: scale(1.12);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
+}
+
+.research-item .cta-people img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.research-item .cta-paper-link {
+  display: inline-block;
+  padding: 6px 20px;
+  border: 2px solid #6667ab;
+  border-radius: 25px;
+  color: #6667ab;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.research-item .cta-paper-link:hover {
+  background: #6667ab;
+  color: #fff;
+}
+
+@media (max-width: 991px) {
+  .research-item {
+    padding: 50px 0;
+  }
+
+  .research-item .research-img {
+    margin-bottom: 26px;
+  }
+}
+
+/*--------------------------------------------------------------
+# Research page: full-height split (picture covers its half, top to bottom)
+--------------------------------------------------------------*/
+.research-item {
+  padding: 0;
+  overflow: hidden;
+}
+
+.research-item .research-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 60px 24px;
+}
+
+.research-item .research-visual {
+  position: relative;
+  min-height: 280px;
+}
+
+/* the picture is zoomed to cover the whole half, from the top of the section to the bottom */
+.research-item .research-visual .research-img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* keep the text lined up with the rest of the page (container edge) on wide screens */
+@media (min-width: 992px) {
+  .research-item .research-text-left {
+    padding-left: max(24px, calc((100vw - 1140px) / 2 + 12px));
+    padding-right: 56px;
+  }
+
+  .research-item .research-text-right {
+    padding-right: max(24px, calc((100vw - 1140px) / 2 + 12px));
+    padding-left: 56px;
+  }
+}
+
+@media (max-width: 991px) {
+  .research-item .research-visual {
+    min-height: 260px;
+  }
+
+  .research-item .research-text {
+    padding: 40px 24px 50px;
+  }
+}
+
+/* Research page: the photo covers the whole page, behind everything */
+body.research-page {
+  background: linear-gradient(rgba(0, 0, 0, 0.58), rgba(0, 0, 0, 0.58)), url("../img/projects/cta1.jpg") center center / cover no-repeat;
+}
+
+@media (min-width: 1024px) {
+  body.research-page {
+    background-attachment: fixed;
+  }
+}
+
+/* sections let the photo show through; text turns white */
+.research-page #research,
+.research-page .research-item,
+.research-page .research-item.section-bg {
+  background: transparent;
+}
+
+.research-page #research {
+  padding: 70px 0 50px;
+}
+
+.research-page #research .section-title h2,
+.research-page .research-item h3,
+.research-page .research-item .cta-people-label {
+  color: #fff;
+}
+
+.research-page #research .section-title h2::after {
+  background: #fff;
+}
+
+.research-page .research-item p {
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.research-page .research-item + .research-item {
+  border-top: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.research-page .research-item .cta-paper-link {
+  border-color: #fff;
+  color: #fff;
+}
+
+.research-page .research-item .cta-paper-link:hover {
+  background: #fff;
+  color: #6667ab;
+}
+
+/* Research page: the menu sits over the dark photo, so use white text until the page is scrolled */
+@media (min-width: 993px) {
+  body.research-page #header:not(.header-scrolled) .logo h1 a,
+  body.research-page #header:not(.header-scrolled) .navbar > ul > li > a:not(.getstarted) {
+    color: #fff;
+  }
+
+  body.research-page #header:not(.header-scrolled) .navbar > ul > li > a:not(.getstarted):hover,
+  body.research-page #header:not(.header-scrolled) .navbar > ul > li > a.active {
+    color: #c9caea;
+  }
+}
+
+/*--------------------------------------------------------------
+# Research page: each figure shown whole, at its natural shape (no cropping)
+--------------------------------------------------------------*/
+.research-item .research-visual {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 0;
+  padding: 40px 24px 0;
+}
+
+.research-item .research-visual .research-img {
+  position: static;
+  width: 100%;
+  height: auto;
+  max-width: 720px;
+  object-fit: contain;
+  border-radius: 10px;
+}
+
+@media (min-width: 992px) {
+  .research-item .research-visual {
+    padding-top: 40px;
+    padding-bottom: 40px;
+  }
+
+  /* line the picture up with the page's content edge, like the text */
+  .research-item .research-visual.order-lg-2 {
+    padding-right: max(24px, calc((100vw - 1140px) / 2 + 12px));
+    padding-left: 24px;
+  }
+
+  .research-item .research-visual.order-lg-1 {
+    padding-left: max(24px, calc((100vw - 1140px) / 2 + 12px));
+    padding-right: 24px;
+  }
+}
+
+/* Research page: the "Home / Research" strip is part of the photo background too */
+.research-page .breadcrumbs {
+  background: transparent;
+}
+
+.research-page .breadcrumbs h1,
+.research-page .breadcrumbs h2,
+.research-page .breadcrumbs ol li {
+  color: #fff;
+}
+
+.research-page .breadcrumbs ol li a {
+  color: #c9caea;
+}
+
+.research-page .breadcrumbs ol li a:hover {
+  color: #fff;
+}
+
+.research-page .breadcrumbs ol li + li::before {
+  color: rgba(255, 255, 255, 0.6);
+}
