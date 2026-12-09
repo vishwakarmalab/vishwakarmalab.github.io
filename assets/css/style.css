@@ -2628,6 +2628,6 @@ body.research-page {
 /* Home page: a little more room between the Collaborators and Funding columns */
 @media (min-width: 992px) {
   .collab-side .container > .row {
-    --bs-gutter-x: 4.5rem;
+    --bs-gutter-x: 8rem;
   }
 }
