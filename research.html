@@ -26,7 +26,7 @@
   <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
 
   <!-- Template Main CSS File -->
-  <link href="assets/css/style.css?v=88dcb415" rel="stylesheet">
+  <link href="assets/css/style.css?v=e07f06ac" rel="stylesheet">
 
   <!-- =======================================================
   * Template Name: Bethany - v4.10.0
@@ -331,44 +331,6 @@
 
   <!-- Template Main JS File -->
   <script src="assets/js/main.js"></script>
-
-  <script>
-    /* Size guide for the figures: open research.html?sizes to see the box each picture must fit.
-       Nothing shows for normal visitors. */
-    (function () {
-      if (!/[?&]sizes\b/.test(location.search)) return;
-      var st = document.createElement('style');
-      st.textContent =
-        '.research-visual{outline:2px dotted rgba(255,255,255,.55);outline-offset:-2px}' +
-        '.size-wrap{position:relative;display:block;width:100%;max-width:720px;outline:3px dashed #ffd54a}' +
-        '.size-wrap img{display:block;width:100%;height:auto;max-width:none}' +
-        '.size-label{position:absolute;left:0;top:0;z-index:5;background:#ffd54a;color:#222;font:600 12px/1.45 ui-monospace,Menlo,Consolas,monospace;padding:4px 8px;max-width:100%}' +
-        '.size-bar{position:fixed;left:0;right:0;bottom:0;z-index:9999;background:#ffd54a;color:#222;font:600 13px/1.5 ui-monospace,Menlo,Consolas,monospace;padding:8px 14px}';
-      document.head.appendChild(st);
-      var imgs = [].slice.call(document.querySelectorAll('.research-img'));
-      var labels = imgs.map(function (img) {
-        var wrap = document.createElement('span'); wrap.className = 'size-wrap';
-        img.parentNode.insertBefore(wrap, img); wrap.appendChild(img);
-        var lab = document.createElement('span'); lab.className = 'size-label'; wrap.appendChild(lab);
-        return lab;
-      });
-      var bar = document.createElement('div'); bar.className = 'size-bar'; document.body.appendChild(bar);
-      function refresh() {
-        imgs.forEach(function (img, i) {
-          var w = Math.round(img.getBoundingClientRect().width), h = Math.round(img.getBoundingClientRect().height);
-          var nw = img.naturalWidth, nh = img.naturalHeight, need = w * 2;
-          labels[i].innerHTML = 'shown: ' + w + ' x ' + h + ' px<br>file now: ' + nw + ' x ' + nh + ' px' +
-            (nw < need ? ' (low: ' + Math.round(nw / w * 100) / 100 + 'x)' : ' (ok: ' + Math.round(nw / w * 100) / 100 + 'x)');
-        });
-        var w0 = imgs.length ? Math.round(imgs[0].getBoundingClientRect().width) : 0;
-        bar.textContent = 'SIZE GUIDE  |  window ' + window.innerWidth + ' px  |  picture box: ' + w0 +
-          ' px wide, height follows the picture  |  export about ' + (w0 * 2) + ' px wide (2x) so it stays sharp on high-resolution screens';
-      }
-      imgs.forEach(function (img) { img.addEventListener('load', refresh); });
-      window.addEventListener('load', refresh); window.addEventListener('resize', refresh); refresh();
-    })();
-  </script>
-
 </body>
 
 </html>
