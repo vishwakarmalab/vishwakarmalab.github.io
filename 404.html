@@ -89,30 +89,59 @@
 
     <!-- Main Content starts from here -->
     <section class="inner-page">
-      <section id="portfolio-details" class="portfolio-details">
+      <style>
+        .nf { text-align: center; padding: 30px 0 50px; }
+        .nf-code { font-family: var(--font-heading); font-weight: 700; font-size: clamp(80px, 18vw, 170px); line-height: 1; color: var(--navy-800); letter-spacing: 4px; }
+        .nf-code .nf-cell { display: inline-block; width: .72em; height: .72em; border-radius: 50%; vertical-align: -.04em;
+          border: .07em solid var(--gold-500); background: radial-gradient(circle at 55% 45%, var(--gold-300) 0 16%, transparent 17%), var(--navy-50);
+          animation: nf-wobble 3s ease-in-out infinite; }
+        @keyframes nf-wobble { 0%,100% { transform: rotate(-8deg) scale(1); } 50% { transform: rotate(8deg) scale(1.06); } }
+        .nf h2 { font-family: var(--font-heading); color: var(--navy-800); margin: 10px 0 6px; }
+        .nf .nf-sub { color: var(--text-2); max-width: 560px; margin: 0 auto 18px; }
+        .nf-excuse { min-height: 56px; max-width: 560px; margin: 0 auto 22px; padding: 14px 18px; border-left: 4px solid var(--gold-500);
+          background: var(--navy-50); color: var(--navy-800); font-style: italic; text-align: left; border-radius: 4px; }
+        .nf-actions { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+        .nf-actions a, .nf-actions button { padding: 10px 20px; border-radius: 999px; font-weight: 600; font-family: var(--font-body); cursor: pointer;
+          border: 1.5px solid var(--navy-700); background: transparent; color: var(--navy-800); text-decoration: none; transition: all .2s ease; }
+        .nf-actions .nf-primary { background: var(--navy-800); color: #fff; }
+        .nf-actions a:hover, .nf-actions button:hover { background: var(--navy-600); border-color: var(--navy-600); color: #fff; transform: translateY(-2px); }
+        .nf-foot { margin-top: 26px; font-size: 13px; color: var(--muted); }
+      </style>
       <div class="container">
-        <div class="row">
-          <!-- <h2 style = "text-align: center"><strong>Medhavi Vishwakarma</strong> <br><br></h2> -->
-          <div class="col-lg-8">
-
-            <h2>Oopss!...</h2>
-            <h1>Not Found</h1>
-            <br>
-            <!-- <h4>You weren't supposed to see this...</h4> -->
-            <br><br>
-
-            <p><i>There is no place like <a href="index.html"> home </a></p></i>
-
+        <div class="nf">
+          <div class="nf-code" aria-label="404">4<span class="nf-cell"></span>4</div>
+          <h2>Page not found</h2>
+          <p class="nf-sub">The page you were looking for has undergone apoptosis. Our condolences. Our incubator has been searched twice.</p>
+          <div class="nf-excuse" id="nf-excuse" role="status">Hypothesis: you typed the URL wrong. Null hypothesis: we deleted the page. Both are p &lt; 0.05.</div>
+          <div class="nf-actions">
+            <a class="nf-primary" href="index.html">Back to the lab</a>
+            <a href="team.html">Meet the team</a>
+            <a href="research.html">See some real research</a>
+            <button type="button" id="nf-more">Another excuse</button>
           </div>
-
-
-
+          <p class="nf-foot">No cells were harmed in the making of this error. (Several grad students were mildly inconvenienced.)</p>
         </div>
       </div>
-
-      </div>
-    </section><!-- End Portfolio Details Section -->
-
+      <script>
+        (function () {
+          var lines = [
+            "This page was last seen migrating toward a chemoattractant gradient. It did not come back.",
+            "The page did not pass the quality-control check and was gently discarded in the biohazard bin.",
+            "It's not a bug, it's a mechanical failure: we applied too much stress and the link ruptured.",
+            "We ran the western blot three times. The page band never showed up.",
+            "The link was lost to contamination. Mycoplasma, probably. It's always mycoplasma.",
+            "This page is in the -80. Retrieval requires a grad student and a very long afternoon.",
+            "Plot twist: the page was never here. n = 1, so we cannot say anything.",
+            "The reviewer asked for more data. The page left to collect some and has not returned.",
+            "This page is left for the user as an exercise."
+          ];
+          var i = 0, el = document.getElementById("nf-excuse");
+          document.getElementById("nf-more").addEventListener("click", function () {
+            i = (i + 1 + Math.floor(Math.random() * (lines.length - 1))) % lines.length;
+            el.textContent = lines[i];
+          });
+        })();
+      </script>
     </section>
 
   </main><!-- End #main -->

@@ -26,6 +26,7 @@ ROOT = Path(__file__).resolve().parent.parent
 PAGES = [
     "index.html", "team.html", "memories.html", "Publications.html", "Timeline.html",
     "alumni.html", "PositionsAvailable.html", "404.html", "research.html",
+    "memberspage/akte-isha-s.html", "memberspage/avani.html", "memberspage/christopher-dennis-j.html", "memberspage/jijo-jose.html", "memberspage/mahema-cm.html", "memberspage/nischal.html", "memberspage/p-harshini.html", "memberspage/rashmi-ira.html", "memberspage/sreelakshmi.html", "memberspage/sreenjoy-saha.html", "memberspage/suthavarshini-s.html", "memberspage/varnit.html",
     "ad.html", "bs.html", "cs.html", "gb.html", "hk.html", "ln.html", "mv.html", "sm.html", "tt.html",
 ]
 
@@ -33,6 +34,7 @@ PAGES = [
 ACTIVE = {
     "index.html": "home",
     "team.html": "team", "alumni.html": "team",
+    "memberspage/akte-isha-s.html": "team", "memberspage/avani.html": "team", "memberspage/christopher-dennis-j.html": "team", "memberspage/jijo-jose.html": "team", "memberspage/mahema-cm.html": "team", "memberspage/nischal.html": "team", "memberspage/p-harshini.html": "team", "memberspage/rashmi-ira.html": "team", "memberspage/sreelakshmi.html": "team", "memberspage/sreenjoy-saha.html": "team", "memberspage/suthavarshini-s.html": "team", "memberspage/varnit.html": "team", 
     "ad.html": "team", "bs.html": "team", "cs.html": "team", "gb.html": "team",
     "hk.html": "team", "ln.html": "team", "mv.html": "team", "sm.html": "team", "tt.html": "team",
     "memories.html": "join", "PositionsAvailable.html": "join",

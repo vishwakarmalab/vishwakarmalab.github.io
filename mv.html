@@ -34,6 +34,19 @@
   * Author: BootstrapMade.com
   * License: https://bootstrapmade.com/license/
   ======================================================== -->
+  <style>
+    .profile-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 18px; }
+    .profile-links a {
+      display: inline-flex; align-items: center; gap: 6px;
+      width: 42px; height: 42px; justify-content: center; border-radius: 50%;
+      border: 1.5px solid var(--navy-700); color: var(--navy-800);
+      font-family: var(--font-body); font-weight: 600; font-size: 14px; line-height: 1;
+      text-decoration: none; transition: all .2s ease;
+    }
+    .profile-links a i { font-size: 22px; color: var(--gold-700); transition: color .2s ease; }
+    .profile-links a:hover { background: var(--navy-800); border-color: var(--navy-800); color: #fff; transform: translateY(-2px); box-shadow: 0 4px 10px rgba(20,33,61,.18); }
+    .profile-links a:hover i { color: var(--gold-400); }
+  </style>
 </head>
 
 <body>
@@ -98,11 +111,10 @@
               <div class="swiper-wrapper align-items-center">
                 <img src="assets/img/team/Medhavi.jpg" alt="">
               </div>
-              <div class="social text-right">
-                <a href="https://twitter.com/Medhavishwa" target="_blank"><i class="ri-twitter-fill"></i></a>
-                <a href="https://www.linkedin.com/in/medhavi-vishwakarma-155303262/", target="_blank"> <i class="ri-linkedin-box-fill"></i> </a>
-                <a href="" target = "_blank"><i class="ri-links-fill"></i> </a>
-                <a href="assets/files/CV_Medhavi.pdf" target = "_blank"><i class="ri-article-line"></i> </a>
+              <div class="profile-links">
+                <a href="https://www.linkedin.com/in/medhavi-vishwakarma-155303262/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><i class="ri-linkedin-box-fill"></i></a>
+                <a href="https://twitter.com/Medhavishwa" target="_blank" rel="noopener" aria-label="Twitter" title="Twitter"><i class="ri-twitter-fill"></i></a>
+                <a href="assets/files/CV_Medhavi.pdf" target="_blank" rel="noopener" aria-label="CV" title="CV"><i class="ri-article-line"></i></a>
               </div>
             </div>
           </div>
