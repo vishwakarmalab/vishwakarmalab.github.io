@@ -12,7 +12,7 @@ It is a plain HTML, CSS and JavaScript site built on the Bootstrap "Bethany" tem
 | `team.html` | Members (the team grid) |
 | `alumni.html` | Alumni: a map and one table, grouped Research Associate, M.S., M.Tech, Interns |
 | `research.html` | Ongoing research: four projects, each with text and a figure |
-| `memories.html` | Join Us: positions and the photo slideshow |
+| `joinus.html` | Join Us: positions and the photo slideshow |
 | `Publications.html` | Publications list |
 | `Timeline.html` | Lab timeline |
 | `PositionsAvailable.html` | Open positions |

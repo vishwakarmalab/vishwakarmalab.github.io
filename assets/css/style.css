@@ -1896,9 +1896,11 @@ cta2 {
   bottom: 0;
   left: 0;
   display: flex;
-  align-items: center;
-  justify-content: center;
   padding: 16px;
+  overflow-y: auto; /* normal scrolling (wheel / touch) when the text is long */
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.6) transparent;
   background: rgba(20, 33, 61, 0.82); /* navy tint behind the hover text */
   opacity: 0;
   transition: opacity 0.35s ease;
@@ -1906,7 +1908,7 @@ cta2 {
 }
 
 .team.team-compact .member .pic .pic-text p {
-  margin: 0;
+  margin: auto 0; /* centred when short, starts at top and scrolls when long */
   color: #fff;
   font-size: 13px;
   line-height: 1.5;
@@ -1915,6 +1917,7 @@ cta2 {
 
 .team.team-compact .member .pic:hover .pic-text {
   opacity: 1;
+  pointer-events: auto; /* lets the wheel / touch scroll the text */
 }
 
 @media (max-width: 991px) {
@@ -2105,6 +2108,13 @@ cta2 {
 /* extra space above the Research Interns button (the one without a link) */
 .memories-row .cta .cta-btn:not([href]) {
   margin-top: 40px;
+}
+
+/* gap between the Join Us text and the slideshow */
+@media (min-width: 992px) {
+  .memories-row > .col-lg-5 {
+    padding-right: 56px;
+  }
 }
 
 /* empty background (no photo, no color): dark text and outlines so it reads on the white page */
@@ -2399,10 +2409,6 @@ cta2 {
   background: #fff;
 }
 
-.research-item + .research-item {
-  border-top: 1px solid var(--line);
-}
-
 /* contributors + paper button */
 .research-item .cta-row {
   display: flex;
@@ -2415,14 +2421,18 @@ cta2 {
 
 .research-item .cta-people {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 12px;
 }
 
+/* "Contributors:" on its own line, the circles underneath */
 .research-item .cta-people-label {
+  flex: 0 0 100%;
   color: var(--ink);
   font-weight: 600;
   margin-right: 4px;
+  margin-bottom: -2px;
 }
 
 .research-item .cta-people a {
@@ -2519,6 +2529,19 @@ cta2 {
   }
 }
 
+/* wider text column (about 58%), narrower picture (about 42%) */
+@media (min-width: 992px) {
+  .research-item .research-text {
+    flex: 0 0 auto;
+    width: 58%;
+  }
+
+  .research-item .research-visual {
+    flex: 0 0 auto;
+    width: 42%;
+  }
+}
+
 @media (max-width: 991px) {
   .research-item .research-visual {
     min-height: 260px;
@@ -2565,10 +2588,6 @@ body.research-page {
   color: rgba(255, 255, 255, 0.92);
 }
 
-.research-page .research-item + .research-item {
-  border-top: 1px solid rgba(255, 255, 255, 0.18);
-}
-
 .research-page .research-item .cta-paper-link {
   border-color: #fff;
   color: #fff;
@@ -2593,41 +2612,25 @@ body.research-page {
 }
 
 /*--------------------------------------------------------------
-# Research page: each figure shown whole, at its natural shape (no cropping)
+# Research page: picture covers its column fully, top to bottom
 --------------------------------------------------------------*/
 .research-item .research-visual {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 0;
-  padding: 40px 24px 0;
+  position: relative;
+  padding: 0;
+  min-height: 280px;
 }
 
 .research-item .research-visual .research-img {
-  position: static;
+  position: absolute;
+  top: 0;
+  left: 0;
   width: 100%;
-  height: auto;
-  max-width: 720px;
-  object-fit: contain;
-  border-radius: 10px;
-}
-
-@media (min-width: 992px) {
-  .research-item .research-visual {
-    padding-top: 40px;
-    padding-bottom: 40px;
-  }
-
-  /* line the picture up with the page's content edge, like the text */
-  .research-item .research-visual.order-lg-2 {
-    padding-right: max(24px, calc((100vw - 1140px) / 2 + 12px));
-    padding-left: 24px;
-  }
-
-  .research-item .research-visual.order-lg-1 {
-    padding-left: max(24px, calc((100vw - 1140px) / 2 + 12px));
-    padding-right: 24px;
-  }
+  height: 100%;
+  max-width: none;
+  margin: 0;
+  border-radius: 0;
+  object-fit: cover;
+  object-position: center;
 }
 
 /* Research page: the "Home / Research" strip is part of the photo background too */
