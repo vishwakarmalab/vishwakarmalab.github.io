@@ -17,7 +17,6 @@ It is a plain HTML, CSS and JavaScript site built on the Bootstrap "Bethany" tem
 | `Timeline.html` | Lab timeline |
 | `PositionsAvailable.html` | Open positions |
 | `404.html` | "Page not found" |
-| `ad.html`, `bs.html`, `cs.html`, `gb.html`, `hk.html`, `ln.html`, `mv.html`, `sm.html`, `tt.html` | One page per member (initials in the name: Amrapali Datta, Bhargavi, Chandan Shringi, Gokul, Hrishikesh Kumbar, Lakshmi NG, Medhavi Vishwakarma, Sindhu M, Tanishq Tejaswi) |
 
 Old or unused pages, kept for reference and not linked from the menu: `index_v1_live.html`, `inner-page - Copy.html`, `medhavi-portfolio.html`, `portfolio-details.html`, `collaborators.html`, `trash.html`.
 
